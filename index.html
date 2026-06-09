@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prince Dr. K. Vasudevan Engineering & Technology College</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDEBAR OVERLAY -->
+<div class="sidebar-overlay" id="overlay" onclick="closeSidebar()"></div>
+
+<!-- SIDEBAR -->
+<div class="sidebar" id="sidebar">
+  <nav>
+    <a onclick="showPage('home')" class="sidebar-link active" data-page="home">
+      <span class="sidebar-icon">🏛️</span> Home
+    </a>
+    <a onclick="showPage('courses')" class="sidebar-link" data-page="courses">
+      <span class="sidebar-icon">📚</span> Courses & Fees
+    </a>
+    <a onclick="showPage('faculty')" class="sidebar-link" data-page="faculty">
+      <span class="sidebar-icon">👨‍🏫</span> Faculty / Staff
+    </a>
+    <a onclick="showPage('bus')" class="sidebar-link" data-page="bus">
+      <span class="sidebar-icon">🚌</span> Bus Routes
+    </a>
+    <a onclick="showPage('placements')" class="sidebar-link" data-page="placements">
+      <span class="sidebar-icon">💼</span> Placements
+    </a>
+    <a onclick="showPage('ranks')" class="sidebar-link" data-page="ranks">
+      <span class="sidebar-icon">🏆</span> Rank Holders
+    </a>
+    <a onclick="showPage('gallery')" class="sidebar-link" data-page="gallery">
+      <span class="sidebar-icon">🖼️</span> Gallery
+    </a>
+    <a onclick="showPage('contact')" class="sidebar-link" data-page="contact">
+      <span class="sidebar-icon">📞</span> Contact Us
+    </a>
+  </nav>
+</div>
+
+<!-- TOP NAV -->
+<nav>
+  <a class="nav-brand" onclick="showPage('home')" style="cursor:pointer">
+    <div class="nav-emblem">P</div>
+    <span class="nav-title">Prince Dr. K. Vasudevan<br>Engg & Tech College</span>
+  </a>
+  <div class="nav-links">
+    <a onclick="showPage('home')" class="nav-link active" data-page="home">Home</a>
+    <a onclick="showPage('courses')" class="nav-link" data-page="courses">Courses</a>
+    <a onclick="showPage('faculty')" class="nav-link" data-page="faculty">Faculty</a>
+    <a onclick="showPage('placements')" class="nav-link" data-page="placements">Placements</a>
+    <a onclick="showPage('bus')" class="nav-link" data-page="bus">Bus Routes</a>
+    <a onclick="showPage('ranks')" class="nav-link" data-page="ranks">Rank Holders</a>
+    <a onclick="showPage('gallery')" class="nav-link" data-page="gallery">Gallery</a>
+    <a onclick="showPage('contact')" class="nav-link" data-page="contact">Contact</a>
+  </div>
+  <button class="hamburger" id="hamburger" onclick="toggleSidebar()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- TICKER -->
+<div class="ticker" style="margin-top:64px">
+  <div class="ticker-inner">
+    <span class="ticker-tag">📢 Notice</span>
+    <span class="ticker-text">
+      Admissions Open 2025–26 &nbsp;|&nbsp; Anna University Results Published – Check Portal &nbsp;|&nbsp; Campus Drive: TCS, Infosys, Wipro – Register Now &nbsp;|&nbsp; NAAC Accreditation Renewed &nbsp;|&nbsp; Final Year Project Exhibition – March 15 &nbsp;|&nbsp; Sports Day – Feb 28 &nbsp;|&nbsp; Hostel Facility Available for Boys & Girls
+    </span>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 1 — HOME                              -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="hero-geo"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-content">
+      <div class="hero-pill">✦ Affiliated to Anna University, Chennai ✦</div>
+      <h1>Prince Dr. K. Vasudevan<br><em>Engineering & Technology</em><br>College</h1>
+      <p>Shaping tomorrow's engineers with world-class education, industry-ready curriculum, and a legacy of excellence since 2002.</p>
+      <div class="hero-btns">
+        <a onclick="showPage('courses')" class="btn-white">Explore Courses</a>
+        <a onclick="showPage('contact')" class="btn-outline-white">Apply Now</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-bar">
+    <div class="stats-grid">
+      <div><span class="stat-num">5000+</span><span class="stat-lbl">Students</span></div>
+      <div><span class="stat-num">200+</span><span class="stat-lbl">Faculty</span></div>
+      <div><span class="stat-num">95%</span><span class="stat-lbl">Placement Rate</span></div>
+      <div><span class="stat-num">150+</span><span class="stat-lbl">Companies</span></div>
+    </div>
+  </div>
+
+  <!-- WHY US -->
+  <section class="section bg-cream">
+    <div class="section-inner">
+      <div class="section-tag">Why Choose Us</div>
+      <h2 class="section-title">Excellence in Every Dimension</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div style="font-size:2rem;margin-bottom:0.8rem">🎓</div>
+          <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.4rem">World-Class Curriculum</div>
+          <div style="font-size:0.82rem;color:var(--text3);line-height:1.7">Anna University affiliated syllabus enhanced with industry certifications, workshops, and hands-on labs.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:2rem;margin-bottom:0.8rem">🏭</div>
+          <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.4rem">Industry Tie-Ups</div>
+          <div style="font-size:0.82rem;color:var(--text3);line-height:1.7">MoUs with 50+ companies including TCS, Wipro, and HCL for internships, live projects, and placements.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:2rem;margin-bottom:0.8rem">🔬</div>
+          <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.4rem">State-of-Art Labs</div>
+          <div style="font-size:0.82rem;color:var(--text3);line-height:1.7">Fully equipped labs for CSE, ECE, EEE, Mechanical and Civil with latest tools and software licenses.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:2rem;margin-bottom:0.8rem">🏆</div>
+          <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.4rem">University Rankers</div>
+          <div style="font-size:0.82rem;color:var(--text3);line-height:1.7">Consistent university rank holders every year, reflecting the quality of our teaching and academic rigour.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:2rem;margin-bottom:0.8rem">🚌</div>
+          <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.4rem">Transport Network</div>
+          <div style="font-size:0.82rem;color:var(--text3);line-height:1.7">20+ buses covering Chennai, Kancheepuram, Vellore and surrounding districts with AC options.</div>
+        </div>
+        <div class="card">
+          <div style="font-size:2rem;margin-bottom:0.8rem">🏠</div>
+          <div style="font-weight:700;font-size:1rem;color:var(--text);margin-bottom:0.4rem">Hostel Facility</div>
+          <div style="font-size:0.82rem;color:var(--text3);line-height:1.7">Separate Boys & Girls hostels with 24×7 security, Wi-Fi, mess facility, and recreational amenities.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUICK LINKS -->
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div class="section-tag">Quick Access</div>
+      <h2 class="section-title">Explore Our College</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:1rem">
+        <div onclick="showPage('courses')" style="background:var(--green);border-radius:6px;padding:1.5rem;text-align:center;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s" onmouseover="this.style.transform='translateY(-3px)';this.style.boxShadow='0 8px 20px rgba(13,92,58,0.3)'" onmouseout="this.style.transform='';this.style.boxShadow=''">
+          <div style="font-size:1.8rem;margin-bottom:0.5rem">📚</div>
+          <div style="font-size:0.85rem;font-weight:700;color:var(--white)">Courses & Fees</div>
+        </div>
+        <div onclick="showPage('faculty')" style="background:var(--green2);border-radius:6px;padding:1.5rem;text-align:center;cursor:pointer;transition:transform 0.2s,box-shadow 0.2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''">
+          <div style="font-size:1.8rem;margin-bottom:0.5rem">👨‍🏫</div>
+          <div style="font-size:0.85rem;font-weight:700;color:var(--white)">Faculty</div>
+        </div>
+        <div onclick="showPage('placements')" style="background:#0d5c3a;border-radius:6px;padding:1.5rem;text-align:center;cursor:pointer;transition:transform 0.2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''">
+          <div style="font-size:1.8rem;margin-bottom:0.5rem">💼</div>
+          <div style="font-size:0.85rem;font-weight:700;color:var(--white)">Placements</div>
+        </div>
+        <div onclick="showPage('bus')" style="background:#0a4429;border-radius:6px;padding:1.5rem;text-align:center;cursor:pointer;transition:transform 0.2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''">
+          <div style="font-size:1.8rem;margin-bottom:0.5rem">🚌</div>
+          <div style="font-size:0.85rem;font-weight:700;color:var(--white)">Bus Routes</div>
+        </div>
+        <div onclick="showPage('ranks')" style="background:#073d20;border-radius:6px;padding:1.5rem;text-align:center;cursor:pointer;transition:transform 0.2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''">
+          <div style="font-size:1.8rem;margin-bottom:0.5rem">🏆</div>
+          <div style="font-size:0.85rem;font-weight:700;color:var(--white)">Rank Holders</div>
+        </div>
+        <div onclick="showPage('gallery')" style="background:#052e17;border-radius:6px;padding:1.5rem;text-align:center;cursor:pointer;transition:transform 0.2s" onmouseover="this.style.transform='translateY(-3px)'" onmouseout="this.style.transform=''">
+          <div style="font-size:1.8rem;margin-bottom:0.5rem">🖼️</div>
+          <div style="font-size:0.85rem;font-weight:700;color:var(--white)">Gallery</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRINCIPAL MESSAGE -->
+  <section class="section bg-cream">
+    <div class="section-inner">
+      <div class="section-tag">From The Desk Of</div>
+      <div style="display:grid;grid-template-columns:auto 1fr;gap:2rem;align-items:start;max-width:700px">
+        <div>
+          <div class="staff-av" style="width:80px;height:80px;font-size:1.8rem">RK</div>
+        </div>
+        <div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;color:var(--text);margin-bottom:0.2rem">Dr. R. Krishnamurthy</div>
+          <div style="font-size:0.72rem;font-weight:700;color:var(--green2);text-transform:uppercase;letter-spacing:0.12em;margin-bottom:1rem">Principal</div>
+          <p style="font-size:0.9rem;color:var(--text2);line-height:1.8;font-style:italic;border-left:3px solid var(--green2);padding-left:1rem">
+            "Our mission is to nurture engineers who are not only technically proficient but also ethical, innovative, and ready to lead. At Prince Dr. K. Vasudevan Engineering & Technology College, we invest in every student's potential and provide an environment where dreams are transformed into achievements."
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="f-logo">Prince Dr. K. Vasudevan<br>Engineering & Technology College</div>
+          <div class="f-desc">A premier engineering institution committed to academic excellence, research, and producing industry-ready professionals.</div>
+          <div class="f-contact">
+            <div>📍 <span>NH-4, Sriperumbudur – 602 105</span></div>
+            <div>📞 <span>044-XXXX-XXXX</span></div>
+            <div>📧 <span>info@princedrkv.ac.in</span></div>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Academics</h4>
+          <ul>
+            <li><a onclick="showPage('courses')">UG Programmes</a></li>
+            <li><a onclick="showPage('courses')">PG Programmes</a></li>
+            <li><a onclick="showPage('faculty')">Faculty</a></li>
+            <li><a onclick="showPage('ranks')">Rank Holders</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a onclick="showPage('placements')">Placements</a></li>
+            <li><a onclick="showPage('bus')">Bus Routes</a></li>
+            <li><a onclick="showPage('gallery')">Gallery</a></li>
+            <li><a onclick="showPage('contact')">Contact Us</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College. All Rights Reserved.</p>
+        <span class="naac">NAAC Accredited | Anna University</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 2 — COURSES & FEES                    -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-courses">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Academic Programmes</div>
+      <h1 class="section-title" style="color:var(--white)">Courses & Fee Structure</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">AICTE-approved UG and PG programmes across engineering disciplines, affiliated to Anna University, Chennai.</p>
+    </div>
+  </section>
+
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="switchTab(this,'ug')">UG Programmes</button>
+        <button class="tab-btn" onclick="switchTab(this,'pg')">PG Programmes</button>
+      </div>
+      <div class="tab-pane active" id="ug">
+        <div class="grid-3">
+          <div class="card"><div class="course-dept">Dept. of CSE</div><div class="course-name">B.E. Computer Science & Engineering</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹85,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of IT</div><div class="course-name">B.E. Information Technology</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹82,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of ECE</div><div class="course-name">B.E. Electronics & Communication Engineering</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹80,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of EEE</div><div class="course-name">B.E. Electrical & Electronics Engineering</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹78,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of MECH</div><div class="course-name">B.E. Mechanical Engineering</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹78,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of CIVIL</div><div class="course-name">B.E. Civil Engineering</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹75,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of AIDS</div><div class="course-name">B.E. Artificial Intelligence & Data Science</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">New Batch</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹90,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of Biotech</div><div class="course-name">B.E. Biotechnology</div><div class="badges"><span class="badge badge-b">4 Years</span><span class="badge badge-o">60 Seats</span><span class="badge badge-g">AICTE Approved</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹72,000</span></div></div>
+        </div>
+      </div>
+      <div class="tab-pane" id="pg">
+        <div class="grid-3">
+          <div class="card"><div class="course-dept">Dept. of CSE</div><div class="course-name">M.E. Computer Science & Engineering</div><div class="badges"><span class="badge badge-b">2 Years</span><span class="badge badge-o">18 Seats</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹65,000</span></div></div>
+          <div class="card"><div class="course-dept">Dept. of ECE</div><div class="course-name">M.E. Applied Electronics</div><div class="badges"><span class="badge badge-b">2 Years</span><span class="badge badge-o">18 Seats</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹62,000</span></div></div>
+          <div class="card"><div class="course-dept">Management</div><div class="course-name">MBA – Master of Business Administration</div><div class="badges"><span class="badge badge-b">2 Years</span><span class="badge badge-o">60 Seats</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹70,000</span></div></div>
+          <div class="card"><div class="course-dept">Computer Applications</div><div class="course-name">MCA – Master of Computer Applications</div><div class="badges"><span class="badge badge-b">2 Years</span><span class="badge badge-o">60 Seats</span></div><div class="fee-row"><span class="fee-lbl">Annual Fee</span><span class="fee-amt">₹60,000</span></div></div>
+        </div>
+      </div>
+      <div style="margin-top:2rem;padding:1.2rem 1.5rem;background:var(--green-light);border-radius:4px;border-left:3px solid var(--green2)">
+        <p style="font-size:0.82rem;color:var(--text2);line-height:1.7">
+          <strong>Note:</strong> Fees mentioned are approximate and subject to revision by Tamil Nadu Government and Anna University. Scholarship schemes available under SC/ST, BC, and other government categories. Contact Admission Office for exact fee breakup and scholarship details.
+        </p>
+      </div>
+    </div>
+  </section>
+  <footer><div class="footer-inner"><div class="footer-bottom"><p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College.</p><span class="naac">Anna University Affiliated</span></div></div></footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 3 — FACULTY / STAFF                   -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-faculty">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Our Team</div>
+      <h1 class="section-title" style="color:var(--white)">Faculty & Staff</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">Experienced educators, researchers, and industry professionals dedicated to student success.</p>
+    </div>
+  </section>
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div class="section-tag">Administration</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Leadership Team</h2>
+      <div class="grid-4">
+        <div class="card" style="text-align:center"><div class="staff-av">RK</div><div class="staff-name">Dr. R. Krishnamurthy</div><div class="staff-role">Principal</div><div class="staff-dept">Administration</div><div class="staff-exp">Ph.D | 30+ Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">JT</div><div class="staff-name">Prof. J. Thangavel</div><div class="staff-role">T&P Officer</div><div class="staff-dept">Placement Cell</div><div class="staff-exp">M.B.A | 12 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">KR</div><div class="staff-name">Dr. K. Radhakrishnan</div><div class="staff-role">Dean – Academics</div><div class="staff-dept">Academic Affairs</div><div class="staff-exp">Ph.D | 25 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">MA</div><div class="staff-name">Prof. M. Anand</div><div class="staff-role">Dean – R&D</div><div class="staff-dept">Research Cell</div><div class="staff-exp">M.E | 20 Years</div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-cream">
+    <div class="section-inner">
+      <div class="section-tag">Departments</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Heads of Departments</h2>
+      <div class="grid-4">
+        <div class="card" style="text-align:center"><div class="staff-av">SM</div><div class="staff-name">Dr. S. Meenakshi</div><div class="staff-role">HOD – CSE</div><div class="staff-dept">Computer Science</div><div class="staff-exp">Ph.D | 22 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">LM</div><div class="staff-name">Dr. L. Muthukumar</div><div class="staff-role">HOD – IT</div><div class="staff-dept">Info. Technology</div><div class="staff-exp">Ph.D | 16 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">AP</div><div class="staff-name">Dr. A. Prabhakar</div><div class="staff-role">HOD – ECE</div><div class="staff-dept">Electronics & Comm.</div><div class="staff-exp">Ph.D | 20 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">NK</div><div class="staff-name">Dr. N. Kavitha</div><div class="staff-role">HOD – EEE</div><div class="staff-dept">Electrical & Elect.</div><div class="staff-exp">Ph.D | 17 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">VR</div><div class="staff-name">Prof. V. Rajendran</div><div class="staff-role">HOD – MECH</div><div class="staff-dept">Mechanical Engg.</div><div class="staff-exp">M.E | 18 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">PS</div><div class="staff-name">Prof. P. Subramanian</div><div class="staff-role">HOD – CIVIL</div><div class="staff-dept">Civil Engineering</div><div class="staff-exp">M.E | 15 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">GS</div><div class="staff-name">Dr. G. Sathyapriya</div><div class="staff-role">HOD – AIDS</div><div class="staff-dept">AI & Data Science</div><div class="staff-exp">Ph.D | 14 Years</div></div>
+        <div class="card" style="text-align:center"><div class="staff-av">RM</div><div class="staff-name">Dr. R. Malathi</div><div class="staff-role">HOD – Biotech</div><div class="staff-dept">Biotechnology</div><div class="staff-exp">Ph.D | 19 Years</div></div>
+      </div>
+    </div>
+  </section>
+  <footer><div class="footer-inner"><div class="footer-bottom"><p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College.</p><span class="naac">200+ Faculty Members</span></div></div></footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 4 — BUS ROUTES                        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-bus">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Student Transport</div>
+      <h1 class="section-title" style="color:var(--white)">Bus Routes</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">20+ buses covering Chennai, Kancheepuram, Vellore and surrounding districts. Safe, punctual, affordable.</p>
+    </div>
+  </section>
+  
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1.2rem;margin-bottom:2rem">
+        <div class="bus-card"><div class="bus-num">R1</div><div><div class="bus-rname">Tambaram – Chromepet – College</div><div class="bus-stops">Tambaram → Chromepet → Pallavaram → Pammal → Kundrathur → College</div><div class="bus-time">⏰ Dep: 7:30 AM | Return: 5:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R2</div><div><div class="bus-rname">Kancheepuram – Sriperumbudur</div><div class="bus-stops">Kancheepuram → Walajabad → Sriperumbudur → College</div><div class="bus-time">⏰ Dep: 7:00 AM | Return: 5:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R3</div><div><div class="bus-rname">Avadi – Ambattur – Poonamallee</div><div class="bus-stops">Avadi → Ambattur → Poonamallee → Thiruvallur → College</div><div class="bus-time">⏰ Dep: 7:15 AM | Return: 5:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R4</div><div><div class="bus-rname">Guindy – Vadapalani – Porur</div><div class="bus-stops">Guindy → Vadapalani → Porur → Kundrathur → College</div><div class="bus-time">⏰ Dep: 7:20 AM | Return: 5:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R5</div><div><div class="bus-rname">Vellore – Ranipet – Arcot</div><div class="bus-stops">Vellore → Ranipet → Arcot → Kancheepuram → College</div><div class="bus-time">⏰ Dep: 6:30 AM | Return: 5:30 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R6</div><div><div class="bus-rname">Chengalpattu – Madurantakam</div><div class="bus-stops">Chengalpattu → GST Road → Singaperumalkoil → College</div><div class="bus-time">⏰ Dep: 7:10 AM | Return: 5:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R7</div><div><div class="bus-rname">Tiruvottiyur – Perambur – Anna Nagar</div><div class="bus-stops">Tiruvottiyur → Perambur → Anna Nagar → Koyambedu → College</div><div class="bus-time">⏰ Dep: 7:25 AM | Return: 5:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R8</div><div><div class="bus-rname">Pondicherry – Tindivanam</div><div class="bus-stops">Pondicherry → Tindivanam → Villupuram → Kancheepuram → College</div><div class="bus-time">⏰ Dep: 6:00 AM | Return: 6:00 PM</div></div></div>
+        <div class="bus-card"><div class="bus-num">R9</div><div><div class="bus-rname">Arakkonam – Sholinghur</div><div class="bus-stops">Arakkonam → Sholinghur → Tiruttani → Sriperumbudur → College</div><div class="bus-time">⏰ Dep: 6:45 AM | Return: 5:15 PM</div></div></div>
+      </div>
+      <div style="padding:1.2rem 1.5rem;background:var(--green-light);border-radius:4px;border-left:3px solid var(--green2)">
+        <p style="font-size:0.82rem;color:var(--text2);line-height:1.7">
+          <strong>Bus Pass Enquiry:</strong> Contact Transport Office — 044-XXXX-XXXX | Monthly and Semester passes available at subsidised rates. AC buses available for select routes at nominal extra charge. New routes added based on student demand.
+        </p>
+      </div>
+    </div>
+  </section>
+  <footer><div class="footer-inner"><div class="footer-bottom"><p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College.</p><span class="naac">20+ Bus Routes</span></div></div></footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 5 — PLACEMENTS                        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-placements">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Career Success</div>
+      <h1 class="section-title" style="color:var(--white)">Placements</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">Our dedicated placement cell connects students with India's top companies across IT, Core, and Management sectors.</p>
+    </div>
+  </section>
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div class="pl-stats">
+        <div class="pl-stat"><span class="pl-num">95%</span><span class="pl-lbl">Placement Rate 2024</span></div>
+        <div class="pl-stat"><span class="pl-num">₹8.5 LPA</span><span class="pl-lbl">Highest Package</span></div>
+        <div class="pl-stat"><span class="pl-num">150+</span><span class="pl-lbl">Recruiting Companies</span></div>
+      </div>
+      <div class="section-tag">Top Recruiters</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Recruiting Companies</h2>
+      <div class="grid-4">
+        <div class="co-card"><div class="co-icon">TCS</div><div class="co-name">Tata Consultancy Services</div><div class="co-pkg">Upto ₹7 LPA</div></div>
+        <div class="co-card"><div class="co-icon">INF</div><div class="co-name">Infosys</div><div class="co-pkg">Upto ₹6.5 LPA</div></div>
+        <div class="co-card"><div class="co-icon">WIP</div><div class="co-name">Wipro Technologies</div><div class="co-pkg">Upto ₹6 LPA</div></div>
+        <div class="co-card"><div class="co-icon">HCL</div><div class="co-name">HCL Technologies</div><div class="co-pkg">Upto ₹6.5 LPA</div></div>
+        <div class="co-card"><div class="co-icon">CTS</div><div class="co-name">Cognizant</div><div class="co-pkg">Upto ₹7 LPA</div></div>
+        <div class="co-card"><div class="co-icon">CAP</div><div class="co-name">Capgemini</div><div class="co-pkg">Upto ₹6 LPA</div></div>
+        <div class="co-card"><div class="co-icon">L&T</div><div class="co-name">L&T Technology</div><div class="co-pkg">Upto ₹8.5 LPA</div></div>
+        <div class="co-card"><div class="co-icon">ZOH</div><div class="co-name">Zoho Corporation</div><div class="co-pkg">Upto ₹7.5 LPA</div></div>
+        <div class="co-card"><div class="co-icon">HEX</div><div class="co-name">Hexaware</div><div class="co-pkg">Upto ₹5.5 LPA</div></div>
+        <div class="co-card"><div class="co-icon">MPN</div><div class="co-name">Mphasis</div><div class="co-pkg">Upto ₹6 LPA</div></div>
+        <div class="co-card"><div class="co-icon">NTT</div><div class="co-name">NTT Data</div><div class="co-pkg">Upto ₹5.5 LPA</div></div>
+        <div class="co-card"><div class="co-icon">AMZ</div><div class="co-name">Amazon (AMCAT)</div><div class="co-pkg">Upto ₹5 LPA</div></div>
+      </div>
+    </div>
+  </section>
+  <footer><div class="footer-inner"><div class="footer-bottom"><p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College.</p><span class="naac">95% Placement Rate</span></div></div></footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 6 — RANK HOLDERS                      -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-ranks">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Academic Excellence</div>
+      <h1 class="section-title" style="color:var(--white)">University Rank Holders</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">Our students consistently achieve top ranks at Anna University, a testament to dedication and teaching excellence.</p>
+    </div>
+  </section>
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div class="section-tag">Batch 2020–2024</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Recent Rank Holders</h2>
+      <div class="grid-3">
+        <div class="card rank-card"><div class="medal medal-g">🥇</div><div class="rank-pos">University Rank 1</div><div class="rank-name">Priya Dharshini R.</div><div class="rank-dept">B.E. Computer Science & Engineering</div><div class="rank-score">CGPA: 9.87 / 10</div><div class="rank-yr">Batch 2020–2024</div></div>
+        <div class="card rank-card"><div class="medal medal-g">🥇</div><div class="rank-pos">University Rank 2</div><div class="rank-name">Kavitha Lakshmi S.</div><div class="rank-dept">B.E. Electronics & Communication</div><div class="rank-score">CGPA: 9.82 / 10</div><div class="rank-yr">Batch 2020–2024</div></div>
+        <div class="card rank-card"><div class="medal medal-s">🥈</div><div class="rank-pos">University Rank 3</div><div class="rank-name">Arun Prasath M.</div><div class="rank-dept">B.E. Information Technology</div><div class="rank-score">CGPA: 9.78 / 10</div><div class="rank-yr">Batch 2020–2024</div></div>
+        <div class="card rank-card"><div class="medal medal-s">🥈</div><div class="rank-pos">Dept. Rank 1 – EEE</div><div class="rank-name">Santhiya Devi K.</div><div class="rank-dept">B.E. Electrical & Electronics</div><div class="rank-score">CGPA: 9.73 / 10</div><div class="rank-yr">Batch 2020–2024</div></div>
+        <div class="card rank-card"><div class="medal medal-b">🥉</div><div class="rank-pos">Dept. Rank 1 – MECH</div><div class="rank-name">Rajesh Kumar T.</div><div class="rank-dept">B.E. Mechanical Engineering</div><div class="rank-score">CGPA: 9.68 / 10</div><div class="rank-yr">Batch 2020–2024</div></div>
+        <div class="card rank-card"><div class="medal medal-b">🥉</div><div class="rank-pos">Dept. Rank 1 – CIVIL</div><div class="rank-name">Nithya Sri V.</div><div class="rank-dept">B.E. Civil Engineering</div><div class="rank-score">CGPA: 9.61 / 10</div><div class="rank-yr">Batch 2020–2024</div></div>
+      </div>
+    </div>
+  </section>
+  <section class="section bg-cream">
+    <div class="section-inner">
+      <div class="section-tag">Batch 2019–2023</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Previous Rank Holders</h2>
+      <div class="grid-3">
+        <div class="card rank-card"><div class="medal medal-g">🥇</div><div class="rank-pos">University Rank 1</div><div class="rank-name">Divya Bharathi R.</div><div class="rank-dept">B.E. Computer Science & Engineering</div><div class="rank-score">CGPA: 9.91 / 10</div><div class="rank-yr">Batch 2019–2023</div></div>
+        <div class="card rank-card"><div class="medal medal-g">🥇</div><div class="rank-pos">University Rank 2</div><div class="rank-name">Senthilkumar P.</div><div class="rank-dept">B.E. Electronics & Communication</div><div class="rank-score">CGPA: 9.85 / 10</div><div class="rank-yr">Batch 2019–2023</div></div>
+        <div class="card rank-card"><div class="medal medal-s">🥈</div><div class="rank-pos">Dept. Rank 1 – IT</div><div class="rank-name">Anitha Selvi M.</div><div class="rank-dept">B.E. Information Technology</div><div class="rank-score">CGPA: 9.79 / 10</div><div class="rank-yr">Batch 2019–2023</div></div>
+      </div>
+    </div>
+  </section>
+  <footer><div class="footer-inner"><div class="footer-bottom"><p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College.</p><span class="naac">Consistent University Toppers</span></div></div></footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 7 — GALLERY                           -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-gallery">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Campus Life</div>
+      <h1 class="section-title" style="color:var(--white)">Gallery</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">Glimpses of academic life, events, infrastructure, and memorable moments on campus.</p>
+    </div>
+  </section>
+  <section class="section bg-white">
+    <div class="section-inner">
+      <div class="section-tag">Campus Infrastructure</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Our Facilities</h2>
+      <div class="gallery-grid" style="margin-bottom:2.5rem">
+        <div class="gal-item"><div class="gal-emoji">🏛️</div><div class="gal-label">Main Block</div></div>
+        <div class="gal-item"><div class="gal-emoji">💻</div><div class="gal-label">Computer Labs</div></div>
+        <div class="gal-item"><div class="gal-emoji">📚</div><div class="gal-label">Central Library</div></div>
+        <div class="gal-item"><div class="gal-emoji">⚗️</div><div class="gal-label">Research Labs</div></div>
+        <div class="gal-item"><div class="gal-emoji">🏋️</div><div class="gal-label">Gymnasium</div></div>
+        <div class="gal-item"><div class="gal-emoji">🎭</div><div class="gal-label">Auditorium</div></div>
+        <div class="gal-item"><div class="gal-emoji">🌳</div><div class="gal-label">Campus Ground</div></div>
+        <div class="gal-item"><div class="gal-emoji">🍽️</div><div class="gal-label">College Canteen</div></div>
+      </div>
+      <div class="section-tag">Events & Activities</div>
+      <h2 class="section-title" style="font-size:1.4rem;margin-bottom:1.5rem">Memorable Moments</h2>
+      <div class="gallery-grid">
+        <div class="gal-item" style="background:#e8f5ee"><div class="gal-emoji">🎓</div><div class="gal-label">Convocation 2024</div></div>
+        <div class="gal-item" style="background:#f0f7ee"><div class="gal-emoji">🏆</div><div class="gal-label">Sports Day</div></div>
+        <div class="gal-item" style="background:#eaf5f0"><div class="gal-emoji">🎪</div><div class="gal-label">Tech Fest</div></div>
+        <div class="gal-item" style="background:#e8f4ec"><div class="gal-emoji">🤝</div><div class="gal-label">Industry Visit</div></div>
+        <div class="gal-item" style="background:#f2f9f5"><div class="gal-emoji">🌱</div><div class="gal-label">Green Drive</div></div>
+        <div class="gal-item" style="background:#edf6f1"><div class="gal-emoji">🎨</div><div class="gal-label">Cultural Day</div></div>
+      </div>
+    </div>
+  </section>
+  <footer><div class="footer-inner"><div class="footer-bottom"><p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College.</p><span class="naac">Vibrant Campus Life</span></div></div></footer>
+</div>
+
+<!-- ═══════════════════════════════════════════ -->
+<!-- PAGE 8 — CONTACT US                        -->
+<!-- ═══════════════════════════════════════════ -->
+<div class="page" id="page-contact">
+  <section class="section bg-green" style="padding-top:3rem;padding-bottom:2.5rem">
+    <div class="section-inner">
+      <div class="section-tag" style="color:#7dcc9f">Get In Touch</div>
+      <h1 class="section-title" style="color:var(--white)">Contact Us</h1>
+      <p class="section-sub" style="color:rgba(255,255,255,0.7)">We're here to answer your questions about admissions, courses, placements, and more.</p>
+    </div>
+  </section>
+  <section class="section bg-cream">
+    <div class="section-inner">
+      <div class="contact-grid">
+        <div class="contact-info-block">
+          <h3>College Information</h3>
+          <div class="c-row">
+            <div class="c-icon">📍</div>
+            <div><div class="c-detail-lbl">Address</div><div class="c-detail-val">NH-4, Chennai–Bangalore Highway,<br>Near Irungattukottai,<br>Sriperumbudur – 602 105,<br>Tamil Nadu.</div></div>
+          </div>
+          <div class="c-row">
+            <div class="c-icon">📞</div>
+            <div><div class="c-detail-lbl">Phone</div><div class="c-detail-val">044-XXXX-XXXX<br>044-XXXX-XXXY</div></div>
+          </div>
+          <div class="c-row">
+            <div class="c-icon">📧</div>
+            <div><div class="c-detail-lbl">Email</div><div class="c-detail-val">info@princedrkv.ac.in<br>admissions@princedrkv.ac.in</div></div>
+          </div>
+          <div class="c-row">
+            <div class="c-icon">⏰</div>
+            <div><div class="c-detail-lbl">Office Hours</div><div class="c-detail-val">Mon – Sat: 9:00 AM – 5:00 PM<br>Sunday: Closed</div></div>
+          </div>
+          <div style="margin-top:1.5rem;padding:1rem;background:rgba(255,255,255,0.1);border-radius:4px">
+            <div style="font-size:0.72rem;font-weight:700;color:rgba(255,255,255,0.6);text-transform:uppercase;letter-spacing:0.1em;margin-bottom:0.5rem">Department Contacts</div>
+            <div style="font-size:0.8rem;color:rgba(255,255,255,0.85);line-height:2">
+              Admissions: 044-XXXX-X001<br>
+              Placement Cell: 044-XXXX-X002<br>
+              Transport Office: 044-XXXX-X003<br>
+              Hostel Office: 044-XXXX-X004
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Send Us a Message</h3>
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your full name">
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="your@email.com">
+          </div>
+          <div class="form-group">
+            <label>Phone Number</label>
+            <input type="tel" placeholder="+91 XXXXX XXXXX">
+          </div>
+          <div class="form-group">
+            <label>Enquiry Type</label>
+            <select>
+              <option>Select enquiry type</option>
+              <option>Admissions</option>
+              <option>Courses & Fees</option>
+              <option>Placements</option>
+              <option>Bus Routes</option>
+              <option>Hostel</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="4" placeholder="Type your message here..."></textarea>
+          </div>
+          <button class="btn-green" onclick="alert('Thank you! We will contact you soon.')">Send Message</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="f-logo">Prince Dr. K. Vasudevan<br>Engineering & Technology College</div>
+          <div class="f-desc">Empowering engineers with knowledge, values, and skills to build a better tomorrow.</div>
+          <div class="f-contact">
+            <div>📍 <span>NH-4, Sriperumbudur – 602 105</span></div>
+            <div>📞 <span>044-XXXX-XXXX</span></div>
+            <div>📧 <span>info@princedrkv.ac.in</span></div>
+          </div>
+        </div>
+        <div class="f-col">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a onclick="showPage('home')">Home</a></li>
+            <li><a onclick="showPage('courses')">Courses & Fees</a></li>
+            <li><a onclick="showPage('faculty')">Faculty</a></li>
+            <li><a onclick="showPage('bus')">Bus Routes</a></li>
+          </ul>
+        </div>
+        <div class="f-col">
+          <h4>More</h4>
+          <ul>
+            <li><a onclick="showPage('placements')">Placements</a></li>
+            <li><a onclick="showPage('ranks')">Rank Holders</a></li>
+            <li><a onclick="showPage('gallery')">Gallery</a></li>
+            <li><a onclick="showPage('contact')">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 Prince Dr. K. Vasudevan Engineering & Technology College. All Rights Reserved.</p>
+        <span class="naac">NAAC Accredited | Anna University Affiliated</span>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+  function showPage(name) {
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page-' + name).classList.add('active');
+    document.querySelectorAll('.sidebar-link').forEach(l => {
+      l.classList.toggle('active', l.dataset.page === name);
+    });
+    document.querySelectorAll('.nav-link').forEach(l => {
+      l.classList.toggle('active', l.dataset.page === name);
+    });
+    closeSidebar();
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function toggleSidebar() {
+    const sb = document.getElementById('sidebar');
+    const ov = document.getElementById('overlay');
+    const hb = document.getElementById('hamburger');
+    sb.classList.toggle('open');
+    ov.classList.toggle('open');
+    hb.classList.toggle('open');
+  }
+
+  function closeSidebar() {
+    document.getElementById('sidebar').classList.remove('open');
+    document.getElementById('overlay').classList.remove('open');
+    document.getElementById('hamburger').classList.remove('open');
+  }
+
+  function switchTab(btn, paneId) {
+    const section = btn.closest('.section-inner');
+    section.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    section.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(paneId).classList.add('active');
+  }
+</script>
+</body>
+</html>
